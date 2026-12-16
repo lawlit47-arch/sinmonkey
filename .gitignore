@@ -1,0 +1,24 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+.env
+
+# Local dependencies and exported builds
+/node_modules/
+/build/
+npm-debug.log*
+*.log
+*.cache
+Thumbs.db
+
+# Scratch files, diagnostic captures, historical snapshots, and probes
+_*
+夜间更新报告-*.md
+
+# Unused/legacy art kept outside the public project snapshot
+/assets/_unused/
+/assets/opp2_sprites/
+/assets/monkey_platform/MonkeyGamePlatform/*
+!/assets/monkey_platform/MonkeyGamePlatform/Background/
+!/assets/monkey_platform/MonkeyGamePlatform/Background/**
+Thumbs.db
